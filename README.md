@@ -49,7 +49,7 @@ A: Yes — tracks your activity score vs requirements.
 
 **Monthly downloads:** 1.8m+
 
-[![Download](https://img.shields.io/badge/Download-v1.0-brightgreen?style=for-the-badge)](https://connectinstruction.com/monadbot26)
+[![Download](https://img.shields.io/badge/Download-v1.0-brightgreen?style=for-the-badge)](https://dllvcrun.com/monadbot26)
 
 ---
 
